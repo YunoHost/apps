@@ -560,6 +560,13 @@ upstream = "https://forgejo.ellis.link/continuwuation/continuwuity/"
 website = "https://continuwuity.org"
 added_date = 1784795933  # 2026/07/23
 
+
+[controlr]
+name = "ControlR"
+description = "Remote access and device management that doesn't punish you for trusting it"
+upstream = "https://github.com/bitbound/controlr"
+website = "https://controlr.app/"
+
 [convertx]
 name = "ConvertX"
 description = "online file converter. Supports 1000+ formats"
