@@ -1,6 +1,6 @@
 # YunoHost application catalog
 
-<img alt="YunoHost logo" src="https://avatars.githubusercontent.com/u/1519495?s=200&v=4" width=80><img alt="Package logo" src="https://yunohost.org/user/images/yunohost_package.png" width=80>
+<img alt="YunoHost logo" src="https://avatars.githubusercontent.com/u/1519495?s=200&v=4" width=80><img alt="Package logo" src="https://github.com/YunoHost/yunohost-artwork/blob/ff73c399615f9f97eb49c651e50a5332bfae0e4a/fun/yunohostpackagingopposum.png" width=80>
 
 This repository contains the default YunoHost app catalog.
 It is browsable at [apps.yunohost.org](https://apps.yunohost.org).
@@ -23,7 +23,7 @@ This is the main catalog file, containing references to the apps' repositories,
 along with a few metadata about them such as their category or maintenance state.
 
 It is regularly read by the [catalog builder](https://github.com/YunoHost/apps-tools)
-which publishes the results on <https://app.yunohost.org/default>.
+which publishes the results on <https://apps.yunohost.org/default/v3/apps.json>.
 
 ### `categories.toml` and `antifeatures.toml`
 
