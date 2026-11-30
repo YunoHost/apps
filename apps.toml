@@ -154,6 +154,11 @@ state = "notworking"
 subtags = [ "music" ]
 url = "https://github.com/YunoHost-Apps/airsonic_ynh"
 
+[allswap_validator]
+category = "small_utilities"
+state = "working"
+url = "https://github.com/1138014573/allswap_validator_ynh"
+
 [ampache]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
