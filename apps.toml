@@ -552,12 +552,12 @@ state = "working"
 url = "https://github.com/YunoHost-Apps/castopod_ynh"
 
 [catodon]
+added_date = 1796169100 # 2026/12/01
 branch = "main"
 category = "social_media"
 state = "working"
-subtags = [ "microblogging", "blogging", "events" ]
+subtags = [ "blogging", "events", "microblogging" ]
 url = "https://github.com/YunoHost-Apps/catodon_ynh"
-added_date = 1796169100  # 2026/12/01
 
 [cesium]
 added_date = 1674232499 # 2023/01/20
