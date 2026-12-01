@@ -1208,6 +1208,12 @@ upstream = "https://github.com/linuxserver/Heimdall"
 website = "https://heimdall.site/"
 added_date = 1706290178  # 2024/01/26
 
+[hermoso]
+name = "Hermoso"
+description = "AI marketing platform: make image and video ads, post to social channels and run ad campaigns from your own AI agent over MCP"
+upstream = "https://github.com/hermoso-ai/hermoso"
+website = "https://hermoso.ai/"
+
 [hexo]
 name = "Hexo"
 description = "A fast, simple & powerful blog framework, powered by Node.js."
