@@ -5424,6 +5424,14 @@ level = 7
 state = "working"
 url = "https://github.com/YunoHost-Apps/signaturepdf_ynh"
 
+[silentsuite]
+antifeatures = [ "alpha-software" ]
+category = "synchronization"
+potential_alternative_to = [ "Google Calendar", "Google Contacts", "Microsoft Outlook" ]
+state = "working"
+subtags = [ "calendar", "contacts" ]
+url = "https://github.com/silent-suite/silentsuite_ynh"
+
 [silverbullet]
 added_date = 1710170758 # 2024/03/11
 branch = "master"
