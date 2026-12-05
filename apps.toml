@@ -3692,7 +3692,7 @@ antifeatures = [ "non-free-network" ]
 branch = "main"
 category = "social_media"
 level = 7
-potential_alternative_to = [ "Letterboxd" ]
+potential_alternative_to = [ "Letterboxd", "MyAnimeList", "Simkl", "Trakt" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/moviebuff_ynh"
 
