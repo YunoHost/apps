@@ -4381,6 +4381,13 @@ state = "working"
 subtags = [ "videos" ]
 url = "https://github.com/YunoHost-Apps/peertube_remote_runner_ynh"
 
+[peertube_runner_monitor]
+antifeatures = [ "non-free-assets" ]
+category = "system_tools"
+state = "working"
+subtags = [ "monitoring" ]
+url = "https://github.com/souverain-ovh/peertube-runner-monitor"
+
 [pelican]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
