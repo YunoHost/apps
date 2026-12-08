@@ -2025,6 +2025,15 @@ state = "working"
 subtags = [ "microblogging" ]
 url = "https://github.com/YunoHost-Apps/glitchsoc_ynh"
 
+[glitchtip]
+added_date = 1796719925 # 2026/12/08
+branch = "main"
+category = "system_tools"
+potential_alternative_to = [ "Sentry" ]
+state = "working"
+subtags = [ "monitoring" ]
+url = "https://github.com/YunoHost-Apps/glitchtip_ynh"
+
 [globinours]
 added_date = 1788626560 # 2026/09/05
 branch = "main"
