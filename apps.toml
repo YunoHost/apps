@@ -1702,6 +1702,15 @@ state = "working"
 subtags = [ "chat" ]
 url = "https://github.com/YunoHost-Apps/fluffychat_ynh"
 
+[fluxer]
+added_date = 1796825980 # 2026/12/09
+branch = "main"
+category = "communication"
+potential_alternative_to = [ "Discord" ]
+state = "working"
+subtags = [ "chat" ]
+url = "https://github.com/YunoHost-Apps/fluxer_ynh"
+
 [focalboard]
 added_date = 1674232499 # 2023/01/20
 antifeatures = [ "deprecated-software" ]
@@ -3714,6 +3723,13 @@ potential_alternative_to = [ "Facebook Messenger", "Facebook", "MSN" ]
 state = "working"
 subtags = [ "microblogging" ]
 url = "https://github.com/YunoHost-Apps/movim_ynh"
+
+[mrbs]
+added_date = 1796809086 # 2026/12/09
+branch = "main"
+category = "productivity_and_management"
+state = "working"
+url = "https://github.com/YunoHost-Apps/mrbs_ynh"
 
 [mstream]
 added_date = 1683054560 # 2023/05/02
@@ -5939,8 +5955,10 @@ url = "https://github.com/YunoHost-Apps/tracktor_ynh"
 
 [traggo]
 added_date = 1674232499 # 2023/01/20
+antifeatures = [ "deprecated-software" ]
 branch = "master"
 category = "productivity_and_management"
+deprecated_date = 1796748655 # 2026/12/08
 level = 8
 state = "working"
 subtags = [ "task" ]
