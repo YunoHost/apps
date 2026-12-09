@@ -673,3 +673,12 @@ reason = "stale, last push 2021-08-26"
 rejection_pr = "https://github.com/YunoHost/apps/pull/3716"
 upstream = "https://github.com/foxsen/zotero-selfhost"
 website = "https://www.zotero.org/"
+
+[natel]
+name = "Natel"
+description = "Web app for editing contacts on your existing CardDAV server that uses less than 20MB of RAM idle."
+upstream = "https://github.com/KewinDousse/natel"
+website = "https://natel.app"
+rejection_pr = "https://github.com/YunoHost/apps/pull/3733"
+reason = "App is a bit jong with no/near to no community. Let's wait some times and see how it evolves"
+
