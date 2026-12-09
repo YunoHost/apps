@@ -96,7 +96,7 @@ antifeatures = [ "deprecated-software" ]
 branch = "master"
 category = "system_tools"
 deprecated_date = 1766401175 # 2025/12/22
-level = 7
+level = 0
 potential_alternative_to = [ "phpMyAdmin" ]
 state = "working"
 subtags = [ "db" ]
@@ -173,6 +173,15 @@ potential_alternative_to = [ "Capitalism" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/anarchism_ynh"
 
+[anarcosyndicalismebook]
+added_date = 1794072102 # 2026/11/07
+branch = "main"
+category = "reading"
+level = 7
+state = "working"
+subtags = [ "books" ]
+url = "https://github.com/YunoHost-Apps/anarcosyndicalismebook_ynh"
+
 [antigen]
 added_date = 1746178442 # 2025/05/02
 branch = "main"
@@ -180,17 +189,6 @@ category = "system_tools"
 level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/antigen_ynh"
-
-[appflowy]
-added_date = 1736881754 # 2025/01/14
-antifeatures = [ "non-free-network" ]
-branch = "master"
-category = "publishing"
-level = 8
-potential_alternative_to = [ "Notion" ]
-state = "working"
-subtags = [ "wiki" ]
-url = "https://github.com/YunoHost-Apps/appflowy_ynh"
 
 [archivebox]
 added_date = 1674232499 # 2023/01/20
@@ -248,7 +246,7 @@ url = "https://github.com/YunoHost-Apps/arn_messager_ynh"
 added_date = 1766941041 # 2025/12/28
 branch = "main"
 category = "synchronization"
-level = 7
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/atuin_ynh"
 
@@ -264,7 +262,7 @@ url = "https://github.com/YunoHost-Apps/audiobookshelf_ynh"
 added_date = 1729498404 # 2024/10/21
 branch = "master"
 category = "office"
-level = 8
+level = 0
 state = "working"
 subtags = [ "draw" ]
 url = "https://github.com/YunoHost-Apps/autobd_ynh"
@@ -337,7 +335,7 @@ url = "https://github.com/otm33GH/baserow_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "multimedia"
-level = 0
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/bazarr_ynh"
 
@@ -345,7 +343,7 @@ url = "https://github.com/YunoHost-Apps/bazarr_ynh"
 added_date = 1737885571 # 2025/01/26
 branch = "master"
 category = "productivity_and_management"
-level = 7
+level = 8
 state = "working"
 subtags = [ "business_and_ngos" ]
 url = "https://github.com/YunoHost-Apps/benevalibre_ynh"
@@ -553,6 +551,15 @@ potential_alternative_to = [ "Anchor", "Apple Podcasts", "Audible", "Deezer", "S
 state = "working"
 url = "https://github.com/YunoHost-Apps/castopod_ynh"
 
+[catodon]
+added_date = 1796169100 # 2026/12/01
+branch = "main"
+category = "social_media"
+level = 7
+state = "working"
+subtags = [ "blogging", "events", "microblogging" ]
+url = "https://github.com/YunoHost-Apps/catodon_ynh"
+
 [cesium]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -605,14 +612,6 @@ state = "notworking"
 subtags = [ "blog", "website" ]
 url = "https://github.com/YunoHost-Apps/chyrplite_ynh"
 
-[cleanuparr]
-added_date = 1790954005 # 2026/10/02
-branch = "main"
-category = "multimedia"
-state = "working"
-subtags = [ "download" ]
-url = "https://github.com/YunoHost-Apps/cleanuparr_ynh"
-
 [cinny]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -640,6 +639,15 @@ level = 0
 state = "notworking"
 subtags = [ "network" ]
 url = "https://github.com/YunoHost-Apps/cjdns_ynh"
+
+[cleanuparr]
+added_date = 1790954005 # 2026/10/02
+branch = "main"
+category = "multimedia"
+level = 7
+state = "working"
+subtags = [ "download" ]
+url = "https://github.com/YunoHost-Apps/cleanuparr_ynh"
 
 [cloudlog]
 added_date = 1685981922 # 2023/06/05
@@ -818,21 +826,11 @@ state = "working"
 subtags = [ "wiki" ]
 url = "https://github.com/YunoHost-Apps/cowyo_ynh"
 
-[crabfit]
-added_date = 1710114839 # 2024/03/10
-branch = "master"
-category = "productivity_and_management"
-level = 8
-potential_alternative_to = [ "Doodle", "OpenSondage" ]
-state = "working"
-subtags = [ "poll" ]
-url = "https://github.com/YunoHost-Apps/crabfit_ynh"
-
 [croodle]
 added_date = 1766922419 # 2025/12/28
 branch = "main"
 category = "productivity_and_management"
-level = 7
+level = 8
 potential_alternative_to = [ "Doodle", "OpenSondage" ]
 state = "working"
 subtags = [ "poll" ]
@@ -1002,7 +1000,7 @@ url = "https://github.com/YunoHost-Apps/diagramsnet_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "social_media"
-level = 6
+level = 8
 potential_alternative_to = [ "Ello", "Facebook", "Hubzilla", "Myspace", "X" ]
 state = "working"
 subtags = [ "microblogging" ]
@@ -1162,7 +1160,7 @@ url = "https://github.com/YunoHost-Apps/dodoc_ynh"
 added_date = 1744664001 # 2025/04/14
 branch = "master"
 category = "productivity_and_management"
-level = 7
+level = 8
 state = "working"
 subtags = [ "business_and_ngos" ]
 url = "https://github.com/YunoHost-Apps/dokos_ynh"
@@ -1189,9 +1187,19 @@ url = "https://github.com/YunoHost-Apps/dolibarr_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "iot"
-level = 6
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/domoticz_ynh"
+
+[donetick]
+added_date = 1791738661 # 2026/10/11
+branch = "main"
+category = "productivity_and_management"
+level = 7
+potential_alternative_to = [ "Microsoft To-Do", "Todoist", "Wunderlist" ]
+state = "working"
+subtags = [ "task" ]
+url = "https://github.com/YunoHost-Apps/donetick_ynh"
 
 [dont-code]
 added_date = 1674232499 # 2023/01/20
@@ -1461,6 +1469,16 @@ state = "working"
 subtags = [ "text" ]
 url = "https://github.com/YunoHost-Apps/etherpad_mypads_ynh"
 
+[euro-office]
+added_date = 1791472141 # 2026/10/08
+branch = "master"
+category = "office"
+level = 7
+potential_alternative_to = [ "Google Docs", "Microsoft Excel", "Microsoft Office", "Microsoft PowerPoint", "Microsoft Word" ]
+state = "working"
+subtags = [ "impress", "spreadsheet", "text" ]
+url = "https://github.com/YunoHost-Apps/euro-office_ynh"
+
 [excalidraw]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -1484,7 +1502,7 @@ url = "https://github.com/YunoHost-Apps/fab-manager_ynh"
 added_date = 1741876888 # 2025/03/13
 branch = "master"
 category = "small_utilities"
-level = 8
+level = 0
 state = "working"
 url = "https://github.com/YunoHost-Apps/faceprivacy_ynh"
 
@@ -1546,7 +1564,7 @@ url = "https://github.com/YunoHost-Apps/feber_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "productivity_and_management"
-level = 6
+level = 8
 state = "working"
 subtags = [ "poll" ]
 url = "https://github.com/YunoHost-Apps/fider_ynh"
@@ -1555,7 +1573,7 @@ url = "https://github.com/YunoHost-Apps/fider_ynh"
 added_date = 1771861301 # 2026/02/23
 branch = "main"
 category = "office"
-level = 7
+level = 0
 potential_alternative_to = [ "Overleaf" ]
 state = "working"
 subtags = [ "text" ]
@@ -1576,7 +1594,7 @@ url = "https://github.com/YunoHost-Apps/filebrowser_ynh"
 added_date = 1767287592 # 2026/01/01
 branch = "main"
 category = "small_utilities"
-level = 7
+level = 8
 state = "working"
 subtags = [ "files" ]
 url = "https://github.com/YunoHost-Apps/filebrowser-quantum_ynh"
@@ -1594,7 +1612,7 @@ url = "https://github.com/YunoHost-Apps/filegator_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "synchronization"
-level = 7
+level = 8
 potential_alternative_to = [ "WeTransfer" ]
 state = "working"
 subtags = [ "files" ]
@@ -1749,7 +1767,7 @@ url = "https://github.com/YunoHost-Apps/forte_ynh"
 added_date = 1769416807 # 2026/01/26
 branch = "main"
 category = "productivity_and_management"
-level = 7
+level = 8
 potential_alternative_to = [ "WHMCS" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/fossbilling_ynh"
@@ -1866,7 +1884,7 @@ url = "https://github.com/YunoHost-Apps/galette_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "communication"
-level = 6
+level = 8
 state = "working"
 subtags = [ "chat" ]
 url = "https://github.com/YunoHost-Apps/gamja_ynh"
@@ -1884,7 +1902,7 @@ url = "https://github.com/YunoHost-Apps/gancio_ynh"
 added_date = 1674656794 # 2023/01/25
 branch = "master"
 category = "system_tools"
-level = 7
+level = 8
 state = "working"
 subtags = [ "backup" ]
 url = "https://github.com/YunoHost-Apps/garage_ynh"
@@ -1954,7 +1972,7 @@ url = "https://github.com/YunoHost-Apps/gitea-mirror_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "dev"
-level = 8
+level = 6
 potential_alternative_to = [ "GitHub" ]
 state = "working"
 subtags = [ "forge" ]
@@ -2199,16 +2217,6 @@ state = "working"
 subtags = [ "calendar" ]
 url = "https://github.com/YunoHost-Apps/hash-calendar_ynh"
 
-[haste]
-added_date = 1674232499 # 2023/01/20
-branch = "master"
-category = "small_utilities"
-level = 8
-potential_alternative_to = [ "Pastebin", "ZeroBin" ]
-state = "working"
-subtags = [ "pastebin" ]
-url = "https://github.com/YunoHost-Apps/haste_ynh"
-
 [hat]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -2413,7 +2421,7 @@ url = "https://github.com/YunoHost-Apps/iceshrimp_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "system_tools"
-level = 6
+level = 8
 state = "working"
 subtags = [ "network" ]
 url = "https://github.com/YunoHost-Apps/ifconfig-io_ynh"
@@ -2441,7 +2449,7 @@ url = "https://github.com/YunoHost-Apps/ihatemoney_ynh"
 added_date = 1711921326 # 2024/03/31
 branch = "master"
 category = "multimedia"
-level = 6
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/immich_ynh"
 
@@ -2540,7 +2548,7 @@ url = "https://github.com/YunoHost-Apps/itflow_ynh"
 added_date = 1770296771 # 2026/02/05
 branch = "main"
 category = "small_utilities"
-level = 7
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/its-mytabs_ynh"
 
@@ -2563,6 +2571,16 @@ potential_alternative_to = [ "Google Hangouts", "Skype" ]
 state = "working"
 subtags = [ "meeting" ]
 url = "https://github.com/YunoHost-Apps/jangouts_ynh"
+
+[jauto-expose]
+added_date = 1791552610 # 2026/10/09
+branch = "main"
+category = "system_tools"
+level = 7
+potential_alternative_to = [ "Cloudflare Tunnel" ]
+state = "working"
+subtags = [ "network" ]
+url = "https://github.com/YunoHost-Apps/jauto-expose_ynh"
 
 [jeedom]
 added_date = 1674232499 # 2023/01/20
@@ -2604,7 +2622,7 @@ url = "https://github.com/YunoHost-Apps/jenkins_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "synchronization"
-level = 8
+level = 6
 potential_alternative_to = [ "ImageShack", "Imgur" ]
 state = "working"
 subtags = [ "files" ]
@@ -2678,7 +2696,7 @@ url = "https://github.com/YunoHost-Apps/jupyterlab_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "productivity_and_management"
-level = 8
+level = 6
 potential_alternative_to = [ "Trello" ]
 state = "working"
 subtags = [ "task" ]
@@ -2795,8 +2813,10 @@ url = "https://github.com/YunoHost-Apps/koffan_ynh"
 
 [koinsight]
 added_date = 1787249306 # 2026/08/20
+antifeatures = [ "deprecated-software" ]
 branch = "main"
 category = "small_utilities"
+deprecated_date = 1794515086 # 2026/11/12
 level = 7
 state = "working"
 subtags = [ "books" ]
@@ -2830,6 +2850,14 @@ potential_alternative_to = [ "12ft", "13ft" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/ladder_ynh"
 
+[lan-games]
+added_date = 1791804086 # 2026/10/12
+branch = "main"
+category = "games"
+level = 7
+state = "working"
+url = "https://github.com/YunoHost-Apps/lan-games_ynh"
+
 [languagetool]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -2853,7 +2881,7 @@ url = "https://github.com/YunoHost-Apps/lasuite-docs_ynh"
 added_date = 1766235493 # 2025/12/20
 branch = "main"
 category = "communication"
-level = 7
+level = 8
 potential_alternative_to = [ "BigBlueButton", "Jitsi", "Microsoft Teams", "Skype", "Zoom" ]
 state = "working"
 subtags = [ "meeting" ]
@@ -2921,7 +2949,7 @@ url = "https://github.com/YunoHost-Apps/lesma_ynh"
 added_date = 1769416883 # 2026/01/26
 branch = "master"
 category = "productivity_and_management"
-level = 7
+level = 8
 potential_alternative_to = [ "Google Forms", "SurveyMonkey" ]
 state = "working"
 subtags = [ "poll" ]
@@ -2959,7 +2987,7 @@ url = "https://github.com/YunoHost-Apps/libreerp_ynh"
 added_date = 1681904233 # 2023/04/19
 branch = "master"
 category = "social_media"
-level = 8
+level = 0
 potential_alternative_to = [ "IMDb" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/libremdb_ynh"
@@ -2994,7 +3022,7 @@ url = "https://github.com/YunoHost-Apps/librex_ynh"
 added_date = 1732569086 # 2024/11/25
 branch = "master"
 category = "publishing"
-level = 0
+level = 7
 state = "working"
 url = "https://github.com/YunoHost-Apps/lichenmarkdown_ynh"
 
@@ -3029,7 +3057,7 @@ url = "https://github.com/YunoHost-Apps/lingva_ynh"
 added_date = 1769113361 # 2026/01/22
 branch = "main"
 category = "reading"
-level = 7
+level = 8
 potential_alternative_to = [ "Linkwarden", "Pocket", "Shaarli", "Wallabag" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/linkace_ynh"
@@ -3091,7 +3119,7 @@ url = "https://github.com/YunoHost-Apps/localai_ynh"
 added_date = 1768154330 # 2026/01/11
 branch = "main"
 category = "synchronization"
-level = 7
+level = 8
 potential_alternative_to = [ "Apple AirDrop", "LocalSend", "Samsung Quick Share" ]
 state = "working"
 subtags = [ "files" ]
@@ -3119,7 +3147,7 @@ url = "https://github.com/YunoHost-Apps/loki_ynh"
 added_date = 1758166174 # 2025/09/18
 branch = "master"
 category = "social_media"
-level = 6
+level = 8
 potential_alternative_to = [ "Instagram", "TikTok", "YouTube" ]
 state = "working"
 subtags = [ "videos" ]
@@ -3183,7 +3211,7 @@ url = "https://github.com/YunoHost-Apps/lxd-dashboard_ynh"
 added_date = 1786544326 # 2026/08/12
 branch = "main"
 category = "system_tools"
-level = 7
+level = 0
 state = "working"
 url = "https://github.com/YunoHost-Apps/lxd-ui_ynh"
 
@@ -3380,9 +3408,17 @@ url = "https://github.com/YunoHost-Apps/may_ynh"
 added_date = 1765317253 # 2025/12/09
 branch = "main"
 category = "small_utilities"
-level = 7
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/mazanoke_ynh"
+
+[mediamtx]
+added_date = 1793959144 # 2026/11/06
+branch = "main"
+category = "multimedia"
+level = 7
+state = "working"
+url = "https://github.com/YunoHost-Apps/mediamtx_ynh"
 
 [mediatheque]
 added_date = 1783179724 # 2026/07/04
@@ -3430,7 +3466,7 @@ url = "https://github.com/YunoHost-Apps/memo_ynh"
 added_date = 1744663769 # 2025/04/14
 branch = "master"
 category = "office"
-level = 8
+level = 0
 state = "working"
 subtags = [ "text" ]
 url = "https://github.com/YunoHost-Apps/memos_ynh"
@@ -3507,17 +3543,6 @@ state = "working"
 subtags = [ "rssreader" ]
 url = "https://github.com/YunoHost-Apps/miniflux_ynh"
 
-[minio]
-added_date = 1674232499 # 2023/01/20
-antifeatures = [ "deprecated-software" ]
-branch = "master"
-category = "dev"
-deprecated_date = 1771274120 # 2026/02/16
-level = 0
-potential_alternative_to = [ "Dropbox", "Google Drive", "Mega", "Microsoft OneDrive" ]
-state = "working"
-url = "https://github.com/YunoHost-Apps/minio_ynh"
-
 [mirotalk]
 added_date = 1730110998 # 2024/10/28
 branch = "master"
@@ -3532,7 +3557,7 @@ url = "https://github.com/YunoHost-Apps/mirotalk_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "social_media"
-level = 7
+level = 8
 state = "working"
 subtags = [ "microblogging" ]
 url = "https://github.com/YunoHost-Apps/misskey_ynh"
@@ -3598,7 +3623,7 @@ added_date = 1674505944 # 2023/01/23
 antifeatures = [ "arbitrary-limitations" ]
 branch = "master"
 category = "small_utilities"
-level = 6
+level = 0
 state = "working"
 url = "https://github.com/YunoHost-Apps/moncycle_ynh"
 
@@ -3662,6 +3687,16 @@ level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/motioneye_ynh"
 
+[moviebuff]
+added_date = 1794432942 # 2026/11/11
+antifeatures = [ "non-free-network" ]
+branch = "main"
+category = "social_media"
+level = 7
+potential_alternative_to = [ "Letterboxd", "MyAnimeList", "Simkl", "Trakt" ]
+state = "working"
+url = "https://github.com/YunoHost-Apps/moviebuff_ynh"
+
 [movim]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -3671,6 +3706,13 @@ potential_alternative_to = [ "Facebook Messenger", "Facebook", "MSN" ]
 state = "working"
 subtags = [ "microblogging" ]
 url = "https://github.com/YunoHost-Apps/movim_ynh"
+
+[mrbs]
+added_date = 1796809086 # 2026/12/09
+branch = "main"
+category = "productivity_and_management"
+state = "working"
+url = "https://github.com/YunoHost-Apps/mrbs_ynh"
 
 [mstream]
 added_date = 1683054560 # 2023/05/02
@@ -3690,6 +3732,15 @@ level = 7
 state = "working"
 subtags = [ "proxy" ]
 url = "https://github.com/YunoHost-Apps/mtg_ynh"
+
+[mtg-multi]
+added_date = 1795286892 # 2026/11/21
+branch = "main"
+category = "small_utilities"
+level = 7
+state = "working"
+subtags = [ "proxy" ]
+url = "https://github.com/YunoHost-Apps/mtg-multi_ynh"
 
 [mumbleserver]
 added_date = 1674232499 # 2023/01/20
@@ -3803,7 +3854,7 @@ url = "https://github.com/YunoHost-Apps/navidrome_ynh"
 added_date = 1781102177 # 2026/06/10
 branch = "main"
 category = "wat"
-level = 0
+level = 7
 state = "working"
 url = "https://github.com/YunoHost-Apps/nepenthes_ynh"
 
@@ -4062,11 +4113,19 @@ level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/openemr_ynh"
 
+[opengym]
+added_date = 1793571679 # 2026/11/01
+branch = "main"
+category = "small_utilities"
+level = 7
+state = "working"
+url = "https://github.com/YunoHost-Apps/opengym_ynh"
+
 [openobserve]
 added_date = 1767203009 # 2025/12/31
 branch = "main"
 category = "dev"
-level = 7
+level = 8
 state = "working"
 subtags = [ "programming" ]
 url = "https://github.com/YunoHost-Apps/openobserve_ynh"
@@ -4075,7 +4134,7 @@ url = "https://github.com/YunoHost-Apps/openobserve_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "productivity_and_management"
-level = 8
+level = 0
 potential_alternative_to = [ "Asaana", "Basecamp", "Monday" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/openproject_ynh"
@@ -4196,6 +4255,16 @@ level = 0
 state = "notworking"
 url = "https://github.com/YunoHost-Apps/owntracks_ynh"
 
+[oxicloud]
+added_date = 1795025343 # 2026/11/18
+branch = "main"
+category = "synchronization"
+level = 7
+potential_alternative_to = [ "Apple iCloud", "Dropbox", "Google Drive", "Microsoft OneDrive" ]
+state = "working"
+subtags = [ "files" ]
+url = "https://github.com/YunoHost-Apps/oxicloud_ynh"
+
 [pagure]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -4244,6 +4313,14 @@ state = "working"
 subtags = [ "files" ]
 url = "https://github.com/Yunohost-Apps/papra_ynh"
 
+[parley]
+added_date = 1793116430 # 2026/10/27
+branch = "main"
+category = "communication"
+level = 6
+state = "working"
+url = "https://github.com/YunoHost-Apps/parley_ynh"
+
 [paymenter]
 added_date = 1773009251 # 2026/03/08
 branch = "main"
@@ -4267,6 +4344,7 @@ url = "https://github.com/YunoHost-Apps/peachpub_ynh"
 added_date = 1791045085 # 2026/10/03
 branch = "main"
 category = "system_tools"
+level = 7
 state = "working"
 subtags = [ "monitoring" ]
 url = "https://github.com/YunoHost-Apps/peanut_ynh"
@@ -4285,7 +4363,7 @@ url = "https://github.com/YunoHost-Apps/peer-calls_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "social_media"
-level = 6
+level = 8
 potential_alternative_to = [ "Dailymotion", "Twitch", "Vimeo", "YouTube" ]
 state = "working"
 subtags = [ "videos" ]
@@ -4398,7 +4476,7 @@ url = "https://github.com/YunoHost-Apps/photoprism_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "multimedia"
-level = 6
+level = 8
 state = "working"
 subtags = [ "pictures" ]
 url = "https://github.com/YunoHost-Apps/photoview_ynh"
@@ -4647,7 +4725,7 @@ url = "https://github.com/YunoHost-Apps/pmb_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "publishing"
-level = 8
+level = 0
 state = "working"
 subtags = [ "wiki" ]
 url = "https://github.com/YunoHost-Apps/pmwiki_ynh"
@@ -4905,7 +4983,7 @@ url = "https://github.com/YunoHost-Apps/question2answer_ynh"
 added_date = 1770884921 # 2026/02/12
 branch = "main"
 category = "multimedia"
-level = 7
+level = 8
 potential_alternative_to = [ "µTorrent" ]
 state = "working"
 subtags = [ "download" ]
@@ -4918,6 +4996,16 @@ category = "multimedia"
 level = 6
 state = "working"
 url = "https://github.com/YunoHost-Apps/radarr_ynh"
+
+[radicale]
+added_date = 1674232499 # 2023/01/20
+branch = "master"
+category = "synchronization"
+level = 7
+potential_alternative_to = [ "Microsoft Outlook" ]
+state = "working"
+subtags = [ "calendar", "contacts" ]
+url = "https://github.com/YunoHost-Apps/radicale_ynh"
 
 [rallly]
 added_date = 1708020558 # 2024/02/15
@@ -4946,6 +5034,16 @@ level = 8
 state = "working"
 subtags = [ "backup" ]
 url = "https://github.com/YunoHost-Apps/rclone_ynh"
+
+[reactive-resume]
+added_date = 1793346512 # 2026/10/30
+branch = "main"
+category = "office"
+level = 7
+potential_alternative_to = [ "Canva", "Kickresume", "Novoresume", "Resume.io", "Zety" ]
+state = "working"
+subtags = [ "text" ]
+url = "https://github.com/YunoHost-Apps/reactive-resume_ynh"
 
 [readarr]
 added_date = 1696451897 # 2023/10/04
@@ -5129,6 +5227,15 @@ potential_alternative_to = [ "AnyDesk", "TeamViewer" ]
 state = "working"
 url = "https://github.com/YunoHost-Apps/rustdesk-server_ynh"
 
+[rustfs]
+added_date = 1795685089 # 2026/11/26
+branch = "main"
+category = "system_tools"
+level = 7
+state = "working"
+subtags = [ "backup" ]
+url = "https://github.com/YunoHost-Apps/rustfs_ynh"
+
 [rutorrent]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -5203,7 +5310,7 @@ url = "https://github.com/YunoHost-Apps/scrutiny_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "synchronization"
-level = 8
+level = 6
 potential_alternative_to = [ "Dropbox", "Google Drive", "Mega", "Microsoft OneDrive", "Resilio Sync", "Time Machine" ]
 state = "working"
 subtags = [ "files" ]
@@ -5222,7 +5329,7 @@ url = "https://github.com/YunoHost-Apps/searxng_ynh"
 added_date = 1770226764 # 2026/02/04
 branch = "main"
 category = "system_tools"
-level = 7
+level = 8
 state = "working"
 subtags = [ "backup" ]
 url = "https://github.com/YunoHost-Apps/seaweedfs_ynh"
@@ -5231,7 +5338,7 @@ url = "https://github.com/YunoHost-Apps/seaweedfs_ynh"
 added_date = 1768253017 # 2026/01/12
 branch = "main"
 category = "small_utilities"
-level = 7
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/secretsanta_ynh"
 
@@ -5329,7 +5436,7 @@ url = "https://github.com/YunoHost-Apps/signaturepdf_ynh"
 added_date = 1710170758 # 2024/03/11
 branch = "master"
 category = "office"
-level = 8
+level = 6
 potential_alternative_to = [ "Joplin", "Logseq", "Microsoft OneNote", "Obsidian" ]
 state = "working"
 subtags = [ "text" ]
@@ -5343,16 +5450,6 @@ level = 8
 state = "working"
 subtags = [ "chat" ]
 url = "https://github.com/YunoHost-Apps/simplex_ynh"
-
-[slskdn]
-added_date = 1790786870 # 2026/09/30
-antifeatures = [ "non-free-network" ]
-branch = "testing"
-category = "multimedia"
-level = 0
-state = "inprogress"
-subtags = [ "download", "music" ]
-url = "https://github.com/YunoHost-Apps/slskdn_ynh"
 
 [snac]
 added_date = 1772668800 # 2026/03/05
@@ -5387,7 +5484,7 @@ url = "https://github.com/YunoHost-Apps/snipeit_ynh"
 added_date = 1766062149 # 2025/12/18
 branch = "main"
 category = "system_tools"
-level = 7
+level = 8
 state = "working"
 subtags = [ "network" ]
 url = "https://github.com/YunoHost-Apps/snowflake_ynh"
@@ -5666,6 +5763,17 @@ level = 6
 state = "working"
 url = "https://github.com/YunoHost-Apps/tabletweave_ynh"
 
+[tachyon]
+added_date = 1791849600 # 2026/10/13
+branch = "main"
+category = "communication"
+level = 7
+potential_alternative_to = [ "GMail", "Hotmail", "Microsoft Outlook", "Yahoo! Mail" ]
+state = "working"
+subtags = [ "email" ]
+url = "https://github.com/YunoHost-Apps/tachyon_ynh"
+
+
 [tandoor]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
@@ -5705,7 +5813,7 @@ url = "https://github.com/YunoHost-Apps/terraforming-mars_ynh"
 added_date = 1766613909 # 2025/12/24
 branch = "main"
 category = "office"
-level = 7
+level = 8
 state = "working"
 subtags = [ "text" ]
 url = "https://github.com/YunoHost-Apps/textarea_ynh"
@@ -5830,8 +5938,10 @@ url = "https://github.com/YunoHost-Apps/tracktor_ynh"
 
 [traggo]
 added_date = 1674232499 # 2023/01/20
+antifeatures = [ "deprecated-software" ]
 branch = "master"
 category = "productivity_and_management"
+deprecated_date = 1796748655 # 2026/12/08
 level = 8
 state = "working"
 subtags = [ "task" ]
@@ -6004,7 +6114,7 @@ url = "https://github.com/YunoHost-Apps/uptime-kuma_ynh"
 added_date = 1767002855 # 2025/12/29
 branch = "main"
 category = "reading"
-level = 7
+level = 8
 state = "working"
 url = "https://github.com/YunoHost-Apps/upvote-rss_ynh"
 
@@ -6241,7 +6351,7 @@ url = "https://github.com/YunoHost-Apps/wiki-go_ynh"
 added_date = 1764357068 # 2025/11/28
 branch = "main"
 category = "publishing"
-level = 7
+level = 8
 potential_alternative_to = [ "GitBook", "Notion" ]
 state = "working"
 subtags = [ "wiki" ]
@@ -6283,6 +6393,15 @@ level = 6
 state = "working"
 subtags = [ "network" ]
 url = "https://github.com/YunoHost-Apps/wireguard_client_ynh"
+
+[wishlist]
+added_date = 1794576417 # 2026/11/13
+branch = "main"
+category = "social_media"
+level = 6
+potential_alternative_to = [ "Giftful", "Listful", "WishList", "Wishthis" ]
+state = "working"
+url = "https://github.com/YunoHost-Apps/wishlist_ynh"
 
 [wondercms]
 added_date = 1674232499 # 2023/01/20
@@ -6481,7 +6600,7 @@ url = "https://github.com/YunoHost-Apps/z-push_ynh"
 added_date = 1674232499 # 2023/01/20
 branch = "master"
 category = "system_tools"
-level = 7
+level = 8
 state = "working"
 subtags = [ "monitoring" ]
 url = "https://github.com/YunoHost-Apps/zabbix_ynh"
@@ -6531,7 +6650,7 @@ url = "https://github.com/YunoHost-Apps/zipline_ynh"
 added_date = 1780825214 # 2026/06/07
 branch = "main"
 category = "social_media"
-level = 0
+level = 7
 potential_alternative_to = [ "Elk", "Enafore", "Masto-FE", "Phanpy", "Pinafore", "Semaphore" ]
 state = "working"
 subtags = [ "microblogging" ]
