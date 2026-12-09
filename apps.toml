@@ -1702,6 +1702,14 @@ state = "working"
 subtags = [ "chat" ]
 url = "https://github.com/YunoHost-Apps/fluffychat_ynh"
 
+[fluxer]
+branch = "main"
+category = "communication"
+potential_alternative_to = [ "Discord" ]
+state = "working"
+subtags = [ "chat" ]
+url = "https://github.com/YunoHost-Apps/fluxer_ynh"
+
 [focalboard]
 added_date = 1674232499 # 2023/01/20
 antifeatures = [ "deprecated-software" ]
