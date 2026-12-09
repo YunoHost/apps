@@ -2785,6 +2785,12 @@ upstream = "https://github.com/spliit-app/spliit"
 website = "https://spliit.app/"
 added_date = 1752332276  # 2025/07/12
 
+[starling]
+name = "starling"
+description = "End-to-end encrypted location sharing"
+upstream = "https://github.com/munzzyy/starling"
+website = "https://starlingmap.app/"
+
 [stingle-api]
 name = "Stingle API Server"
 description = "Gallery/Camera application with private encrypted Backup and Sync function"
