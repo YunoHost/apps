@@ -385,6 +385,14 @@ upstream = "https://gitlab.com/cactus-comments"
 website = "https://cactus.chat/"
 added_date = 1695656621  # 2023/09/25
 
+
+[cal-rs]
+name = "cal.rs"
+description = "Scheduling that\rrespects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange."
+upstream = "https://github.com/olivierlambert/calrs"
+website = "https://cal.rs/"
+added_date = 1796814927  # 2026/12/09
+
 [calrs]
 name = "calrs"
 description = "complete solution allowing you to manage appointment booking very simply."
@@ -960,13 +968,6 @@ upstream = "https://github.com/flusio/Flus"
 website = "https://flus.fr/"
 added_date = 1791097919  # 2026/10/04
 
-[fluxer]
-name = "Fluxer"
-description = "Discord clone"
-upstream = "https://github.com/fluxerapp"
-website = "https://fluxer.app/"
-added_date = 1783318397  # 2026/07/06
-
 [foldingathome]
 name = "FoldingAtHome"
 description = "Turn your computer's idle power into a global supercomputer for biomedical research."
@@ -1193,13 +1194,12 @@ upstream = "https://github.com/bilde2910/Hauk"
 website = ""
 added_date = 1700830962  # 2023/11/24
 
-[haven]
-name = "Haven"
-description = "Discord alternative with all it's functionalities"
-upstream = "https://github.com/ancsemi/Haven"
-website = "https://ancsemi.github.io/Haven/"
-added_date = 1787163782  # 2026/08/19
-
+[haunt]
+name = "Haunt"
+description = "Static site generator giving authors the full ability to treat website as an expression."
+upstream = "https://git.dthompson.us/haunt"
+website = "https://dthompson.us/projects/haunt.html"
+added_date = 1796807653  # 2026/12/09
 
 [heimdall]
 name = "Heimdall"
@@ -1348,6 +1348,14 @@ upstream = "https://github.com/UCL-INGI/INGInious"
 website = "https://inginious.org"
 added_date = 1695656621  # 2023/09/25
 
+
+[inkweld]
+name = "inkweld"
+description = "collaborative writing platform for novelists & worldbuilders"
+upstream = "https://github.com/bobbyquantum/inkweld"
+website = "https://inkweld.org/"
+added_date = 1796814076  # 2026/12/09
+
 [inventree]
 name = "InvenTree"
 description = "Inventory management system using Django/python with a nice interface."
@@ -1469,6 +1477,14 @@ description = "A 💕 Small Web development kit. Build using HTML, CSS, and Java
 upstream = "https://codeberg.org/kitten/app/"
 website = "https://kitten.small-web.org/"
 added_date = 1743260240  # 2025/03/29
+
+
+[kittygram]
+name = "Kittygram"
+description = "A privacy-friendly frontend for Instagram"
+upstream = "https://codeberg.org/irelephant/kittygram"
+website = ""
+added_date = 1796806026  # 2026/12/09
 
 [klaxon]
 name = "Klaxon"
@@ -1745,6 +1761,14 @@ upstream = "https://github.com/matrix-org/matrix-hookshot"
 website = "https://matrix-org.github.io/matrix-hookshot/latest/index.html"
 added_date = 1742149199  # 2025/03/16
 
+
+[matter-js-server]
+name = "Matter(.js) Server"
+description = "Matter server based on Matter.js, needed for Matter support in Home Assistant"
+upstream = "https://github.com/matter-js/matterjs-server"
+website = ""
+added_date = 1796813983  # 2026/12/09
+
 [mautrix-gmessages]
 name = "mautrix-gmessages"
 description = "A Matrix-Google Messages puppeting bridge."
@@ -1956,6 +1980,14 @@ description = "Create an overlay peer-to-peer network connecting machines regard
 upstream = "https://github.com/netbirdio/netbird"
 website = "https://netbird.io/"
 added_date = 1695656621  # 2023/09/25
+
+
+[netbox]
+name = "Netbox"
+description = "phpIPAM alternative"
+upstream = "https://github.com/netbox-community/netbox"
+website = "https://netboxlabs.com/products/netbox/"
+added_date = 1796807053  # 2026/12/09
 
 [netrunner]
 name = "Netrunner"
@@ -2644,6 +2676,14 @@ website = "https://shadowsocks.org"
 draft = "https://github.com/YunoHost-Apps/shadowsocks_ynh"
 added_date = 1695656621  # 2023/09/25
 
+
+[sharry]
+name = "Sharry"
+description = "file sharing"
+upstream = "https://github.com/eikek/sharry"
+website = "https://eikek.github.io/sharry"
+added_date = 1796814852  # 2026/12/09
+
 [shelfmark]
 name = "Shelfmark"
 description = "Web interface for searching and downloading books and audiobooks from multiple sources."
@@ -2770,6 +2810,13 @@ description = "Track and split expenses between people"
 upstream = "https://github.com/spliit-app/spliit"
 website = "https://spliit.app/"
 added_date = 1752332276  # 2025/07/12
+
+[starling]
+name = "starling"
+description = "End-to-end encrypted location sharing"
+upstream = " https://gitlab.com/Munzzyy/starling"
+website = "https://starlingmap.app/"
+added_date = 1796813338  # 2026/12/09
 
 [stingle-api]
 name = "Stingle API Server"
