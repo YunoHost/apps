@@ -1543,6 +1543,13 @@ upstream = "https://github.com/thedevs-network/kutt"
 website = "https://kutt.it/"
 added_date = 1700303484  # 2023/11/18
 
+
+[label-office]
+name = "Label Office"
+description = "Back office software for independent labels."
+upstream = "https://github.com/wrklst/label-office"
+website = "https://labeloffice.org/"
+
 [lachariotte]
 name = "LaChariotte"
 description = "Outil pour organiser des commandes groupées"
