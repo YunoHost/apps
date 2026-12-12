@@ -673,3 +673,12 @@ reason = "stale, last push 2021-08-26"
 rejection_pr = "https://github.com/YunoHost/apps/pull/3716"
 upstream = "https://github.com/foxsen/zotero-selfhost"
 website = "https://www.zotero.org/"
+
+[label-office]
+name = "Label Office"
+description = "Back office software for independent labels."
+upstream = "https://github.com/wrklst/label-office"
+website = "https://labeloffice.org/"
+rejection_pr = "https://github.com/YunoHost/apps/pull/3748"
+reason = "Niche use-case and still in beta"
+
