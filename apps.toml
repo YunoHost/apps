@@ -5058,6 +5058,7 @@ url = "https://github.com/YunoHost-Apps/rclone_ynh"
 
 [reactive-resume]
 added_date = 1793346512 # 2026/10/30
+antifeatures = [ "package-not-maintained" ]
 branch = "main"
 category = "office"
 level = 7
