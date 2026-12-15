@@ -2154,6 +2154,13 @@ upstream = "https://github.com/openthread/ot-br-posix"
 website = "https://openthread.io/guides/border-router"
 added_date = 1797072683  # 2026/12/12
 
+
+[opentodo]
+name = "OpenTodo"
+description = "Plan your day without renting your to-do list."
+upstream = "https://github.com/OpenTodoApp/OpenTodo"
+website = "https://open-todo.app/"
+
 [organizr]
 name = "organizr"
 description = "Organizr allows you to setup \"Tabs\" that will be loaded all in one webpage"
