@@ -374,6 +374,14 @@ state = "working"
 subtags = [ "monitoring" ]
 url = "https://github.com/YunoHost-Apps/beszel-agent_ynh"
 
+[bharatbox]
+branch = "bharatbox-ynh"
+category = "synchronization"
+potential_alternative_to = [ "Google Drive" ]
+revision = "8c14b50af4302fbe08157496c4ceb97948d7fe6e"
+state = "inprogress"
+url = "https://github.com/itspsr/bharatbox"
+
 [biboumi]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
