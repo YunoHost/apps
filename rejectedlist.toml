@@ -682,3 +682,11 @@ website = "https://labeloffice.org/"
 rejection_pr = "https://github.com/YunoHost/apps/pull/3748"
 reason = "Niche use-case and still in beta"
 
+[natel]
+name = "Natel"
+description = "Web app for editing contacts on your existing CardDAV server that uses less than 20MB of RAM idle."
+upstream = "https://github.com/KewinDousse/natel"
+website = "https://natel.app"
+rejection_pr = "https://github.com/YunoHost/apps/pull/3733"
+reason = "App is a bit jong with no/near to no community. Let's wait some times and see how it evolves"
+
