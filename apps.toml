@@ -5917,6 +5917,7 @@ url = "https://github.com/YunoHost-Apps/tldraw_ynh"
 
 [tooljet]
 added_date = 1674232499 # 2023/01/20
+antifeatures = [ "package-not-maintained" ]
 branch = "master"
 category = "dev"
 level = 0
