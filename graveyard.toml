@@ -16,6 +16,14 @@ deprecated_date = 1729517763 # 2024/10/21
 killed_date = 1756301846 # 2025/08/27
 url = "https://github.com/YunoHost-Apps/aeneria_ynh"
 
+
+[airsonic]
+added_date = 1674232499 # 2023/01/20
+category = "multimedia"
+potential_alternative_to = [ "Deezer", "SoundCloud", "Spotify" ]
+subtags = [ "music" ]
+url = "https://github.com/YunoHost-Apps/airsonic_ynh"
+
 [akkoma]
 added_date = 1674232499 # 2023/01/20
 category = "social_media"
