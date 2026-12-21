@@ -1820,6 +1820,14 @@ state = "working"
 subtags = [ "task" ]
 url = "https://github.com/YunoHost-Apps/freescout_ynh"
 
+[freetar]
+antifeatures = [ "non-free-network" ]
+branch = "main"
+category = "reading"
+potential_alternative_to = [ "Ultimate Guitar" ]
+state = "working"
+url = "https://github.com/YunoHost-Apps/freetar_ynh"
+
 [freshrss]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
