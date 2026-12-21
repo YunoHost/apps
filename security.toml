@@ -105,6 +105,13 @@
     fixed_in_version = "4.15.4~ynh1"
     level = "danger"
 
+    [[apps.lutim]]
+    date = "2026-12-21"
+    title = "Lutim / CRITICAL Important security fixes, undisclosed details."
+    more_infos = ["https://framagit.org/fiat-tux/hat-softwares/lutim/-/releases/0.18.4","https://framagit.org/fiat-tux/hat-softwares/lutim/-/releases/0.18.3","https://framagit.org/fiat-tux/hat-softwares/lutim/-/releases/0.18.2","https://framagit.org/fiat-tux/hat-softwares/lutim/-/releases/0.18.1"]
+    fixed_in_version = "0.18.4~ynh1"
+    level = "danger"
+
 [system]
 
     # This block with Sudo is mainly here to illustrate the syntax for system packages,
