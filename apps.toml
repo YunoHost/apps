@@ -2464,6 +2464,7 @@ url = "https://github.com/YunoHost-Apps/ihatemoney_ynh"
 
 [immich]
 added_date = 1711921326 # 2024/03/31
+antifeatures = [ "paid-content" ]
 branch = "master"
 category = "multimedia"
 level = 8
