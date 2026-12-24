@@ -1180,6 +1180,13 @@ upstream = "https://github.com/HabitRPG/habitica"
 website = "https://habitica.com/"
 added_date = 1695656621  # 2023/09/25
 
+
+[harbor]
+name = "Harbor"
+description = "Distributed social network based on the Polycentric Protocol."
+upstream = "https://code.futo.org/harbor/harbor"
+website = "https://join.harbor.social"
+
 [hauk]
 name = "Hauk"
 description = "Realtime location sharing"
