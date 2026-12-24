@@ -768,6 +768,13 @@ state = "working"
 subtags = [ "chat" ]
 url = "https://github.com/YunoHost-Apps/converse_ynh"
 
+[converter_studio_workbench]
+branch = "main"
+category = "small_utilities"
+state = "working"
+subtags = [ "file_manager" ]
+url = "https://github.com/tariksucu/converter_studio_workbench_ynh"
+
 [convos]
 added_date = 1727292993 # 2024/09/25
 antifeatures = [ "not-totally-free-package" ]
