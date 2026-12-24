@@ -2148,6 +2148,12 @@ upstream = "https://github.com/OpenTodoApp/OpenTodo"
 website = "https://open-todo.app/"
 added_date = 1797368614  # 2026/12/15
 
+[orbit]
+name = "Orbit"
+description = "Realtime task manager with issues, boards, sprints, projects and docs, and an MCP server"
+upstream = "https://github.com/Noveum/orbit"
+website = "https://orbit.noveum.ai"
+
 [organizr]
 name = "organizr"
 description = "Organizr allows you to setup \"Tabs\" that will be loaded all in one webpage"
