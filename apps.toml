@@ -5556,6 +5556,13 @@ state = "working"
 subtags = [ "email" ]
 url = "https://github.com/YunoHost-Apps/sogo_ynh"
 
+[solidping]
+category = "system_tools"
+potential_alternative_to = [ "Better Stack", "Pingdom", "UptimeRobot" ]
+state = "working"
+subtags = [ "monitoring" ]
+url = "https://github.com/fclairamb/solidping_ynh"
+
 [sonarr]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
