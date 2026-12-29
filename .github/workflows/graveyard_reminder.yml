@@ -1,0 +1,72 @@
+name: Remind to archive graveyard repositories
+
+on:
+  pull_request_target:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  remind:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    concurrency:
+      group: graveyard-reminder-${{ github.event.pull_request.number }}
+      cancel-in-progress: false
+    steps:
+      - name: Check out trusted base
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Find new graveyard entries
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --no-tags origin "refs/pull/${PR_NUMBER}/head"
+          ancestor=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
+          python3 - "$ancestor" "$BASE_SHA" "$HEAD_SHA" > "$RUNNER_TEMP/reminder.txt" <<'PY'
+          import subprocess
+          import sys
+          import tomllib
+
+          ancestor, base, head = (
+              tomllib.loads(subprocess.check_output(
+                  ["git", "show", f"{revision}:graveyard.toml"], text=True
+              ))
+              for revision in sys.argv[1:]
+          )
+          added = sorted(head.keys() - ancestor.keys() - base.keys())
+          for app in added:
+              print(f"Remember to archive {head[app]['url']}!")
+          if added:
+              print("\n<!-- graveyard-archive-reminder -->")
+          PY
+
+      - name: Comment on pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/reminder.txt" ]; then
+            exit 0
+          fi
+
+          gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments" > "$RUNNER_TEMP/comments.json"
+          reminder_count=$(jq '[.[][] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- graveyard-archive-reminder -->")))] | length' "$RUNNER_TEMP/comments.json")
+          if [ "$reminder_count" -gt 0 ]; then
+            echo "Archive reminder already posted."
+            exit 0
+          fi
+
+          gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/reminder.txt"
