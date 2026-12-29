@@ -1,0 +1,108 @@
+name: Move app to graveyard
+
+on:
+  workflow_dispatch:
+    inputs:
+      app_id:
+        description: App ID from apps.toml
+        required: true
+        type: string
+
+jobs:
+  create-pr:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    concurrency:
+      group: move-to-graveyard-${{ inputs.app_id }}
+      cancel-in-progress: false
+
+    steps:
+      - name: Validate app ID
+        env:
+          APP_ID: ${{ inputs.app_id }}
+        run: |
+          # schemas/apps.toml.schema.json permits these characters; require a nonempty ID.
+          if [[ ! "$APP_ID" =~ ^[a-z0-9_-]+$ ]]; then
+            echo "::error::Invalid app ID" >&2
+            exit 1
+          fi
+
+      - name: Set up Python for validation
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check app exists
+        id: validate-app
+        env:
+          APP_ID: ${{ inputs.app_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base_sha=$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)
+          gh api -H "Accept: application/vnd.github.raw+json" \
+            "repos/${GITHUB_REPOSITORY}/contents/apps.toml?ref=${base_sha}" > "$RUNNER_TEMP/apps.toml"
+          python -c '
+          import os
+          import sys
+          import tomllib
+
+          with open(os.path.join(os.environ["RUNNER_TEMP"], "apps.toml"), "rb") as file:
+              apps = tomllib.load(file)
+          if os.environ["APP_ID"] not in apps:
+              sys.exit("::error::App ID not found in apps.toml")
+          '
+          echo "base_sha=$base_sha" >> "$GITHUB_OUTPUT"
+
+      - name: Check out apps
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.validate-app.outputs.base_sha }}
+          token: ${{ secrets.YUNOHOST_BOT_TOKEN }}
+
+      - name: Check out apps-tools
+        uses: actions/checkout@v4
+        with:
+          repository: YunoHost/apps-tools
+          path: tools
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: tools/requirements-ci.txt
+
+      - name: Install dependencies
+        run: pip install -r tools/requirements-ci.txt
+
+      - name: Move app to graveyard
+        env:
+          APP_ID: ${{ inputs.app_id }}
+        run: |
+          python tools/move_to_graveyard.py --apps-dir . "$APP_ID"
+          python tools/catalog_linter.py --apps-dir .
+
+      - name: Create pull request
+        id: create-pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.YUNOHOST_BOT_TOKEN }}
+          base: main
+          branch: graveyard/${{ inputs.app_id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          add-paths: |
+            apps.toml
+            graveyard.toml
+          commit-message: Move ${{ inputs.app_id }} to the graveyard
+          committer: yunohost-bot <yunohost-bot@users.noreply.github.com>
+          author: yunohost-bot <yunohost-bot@users.noreply.github.com>
+          title: Move ${{ inputs.app_id }} to the graveyard
+          body: |
+            Move `${{ inputs.app_id }}` from `apps.toml` to `graveyard.toml`.
+
+            The graveyard's `killed_date` will be added by the existing post-commit workflow.
+
+      - name: Report no changes
+        if: steps.create-pr.outputs.pull-request-operation == 'none'
+        run: echo "::notice::No catalog changes; no pull request created."
