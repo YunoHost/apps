@@ -870,6 +870,13 @@ upstream = "https://github.com/exoplatform/"
 website = "https://www.exoplatform.com"
 added_date = 1698609533  # 2023/10/29
 
+
+[fail2ban-ui]
+name = "Fail2Ban UI"
+description = "Management platform for operating Fail2Ban across one or more Linux hosts"
+upstream = "https://github.com/swissmakers/fail2ban-ui"
+website = "https://fail2ban-ui.com/"
+
 [fdroidserver]
 name = "fdroidserver"
 description = "A tool for creating a custom Android F-Droid repository to manage builds, indexes, [...]"
