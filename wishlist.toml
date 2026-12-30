@@ -961,6 +961,13 @@ upstream = "https://framagit.org/flopedt/FlOpEDT"
 website = "https://flopedt.org"
 added_date = 1731263759  # 2024/11/10
 
+
+[flow-sync]
+name = "Flow Sync"
+description = "A self-hostable sync server for Flow and Flow desktop clients."
+upstream = "https://github.com/Flow-Tube/flow-sync"
+website = "https://flow-tube.org/"
+
 [flus]
 name = "Flus"
 description = "Flus brings together feed aggregation, read-later lists and social bookmarking."
