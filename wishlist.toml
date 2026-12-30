@@ -1123,6 +1123,13 @@ upstream = "https://codeberg.org/gothub/gothub"
 website = "https://gothub.app/"
 added_date = 1704180300  # 2024/01/02
 
+
+[gpx-studio]
+name = "gpx.studio"
+description = "online GPX file editor"
+upstream = "https://github.com/gpxstudio/gpx.studio"
+website = "https://gpx.studio"
+
 [gramps-web]
 name = "Gramps Web"
 description = "Collaborative genealogy, based on and interoperable with Gramps."
