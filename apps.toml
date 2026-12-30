@@ -1208,6 +1208,13 @@ state = "working"
 subtags = [ "programming" ]
 url = "https://github.com/YunoHost-Apps/dont-code_ynh"
 
+[dory]
+branch = "main"
+category = "system_tools"
+state = "working"
+subtags = [ "db" ]
+url = "https://github.com/dory-finn/dory_ynh"
+
 [dotclear2]
 added_date = 1674232499 # 2023/01/20
 branch = "master"
