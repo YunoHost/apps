@@ -449,14 +449,6 @@ rejection_pr = "https://github.com/YunoHost/apps/pull/2738"
 upstream = "https://github.com/hcengineering/platform"
 website = "https://huly.io/"
 
-[wafrn]
-description = "A social media website similar to Tumblr. Social-oriented blogging with tags and quote replies."
-name = "Wafrn"
-reason = "unmaintained"
-rejection_pr = "https://github.com/YunoHost/apps/pull/3715"
-upstream = "https://github.com/gabboman/wafrn"
-website = "https://app.wafrn.net"
-
 [wazuh]
 description = "Unified XDR and SIEM protection for endpoints\rand cloud workloads"
 name = "Wazuh"
