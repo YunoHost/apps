@@ -2607,6 +2607,13 @@ upstream = "https://github.com/rybbit-io/rybbit"
 website = "https://rybbit.com/fr"
 added_date = 1787163246  # 2026/08/19
 
+
+[sable]
+name = "Sable"
+description = "Next generation matrix client. Supports: pronouns in bio, custom emoji, setting synchronisation, etc"
+upstream = "https://git.sable.moe/SableClient/sable-next"
+website = "https://sable.moe"
+
 [saltcorn]
 name = "Saltcorn"
 description = "Permet de construire des applications web avec une interface \"no-code\""
