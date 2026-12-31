@@ -1119,6 +1119,7 @@ url = "https://github.com/YunoHost-Apps/dmarcguard_ynh"
 
 [docmost]
 added_date = 1774123958 # 2026/03/21
+antifeatures = [ "not-totally-free-upstream" ]
 branch = "master"
 category = "publishing"
 level = 7
