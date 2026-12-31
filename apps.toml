@@ -826,6 +826,7 @@ url = "https://github.com/YunoHost-Apps/cowyo_ynh"
 
 [croodle]
 added_date = 1766922419 # 2025/12/28
+antifeatures = [ "deprecated-software" ]
 branch = "main"
 category = "productivity_and_management"
 level = 8
