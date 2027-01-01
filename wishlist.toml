@@ -2005,6 +2005,13 @@ upstream = "https://github.com/samuelclay/NewsBlur"
 website = "https://www.newsblur.com"
 added_date = 1695656621  # 2023/09/25
 
+
+[nightscout-nocturne]
+name = "Nightscout Nocturne"
+description = "Diabetes management platform"
+upstream = "https://github.com/nightscout/nocturne"
+website = "https://getnocturne.dev/"
+
 [nocobase]
 name = "NocoBase"
 description = "Plateforme nocode de création d'applications"
